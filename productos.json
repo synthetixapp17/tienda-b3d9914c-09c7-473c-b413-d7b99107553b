@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-03T22:27:25.627Z",
+  "business": {
+    "id": "b3d9914c-09c7-473c-b413-d7b99107553b",
+    "name": "tienda v1",
+    "slogan": "",
+    "whatsapp": "",
+    "whatsappMessage": "",
+    "logo": null,
+    "banner": null,
+    "showUsdReference": false,
+    "vesPerUsd": null,
+    "colors": {
+      "primary": "#37474f",
+      "accent": "#827717"
+    }
+  },
+  "products": []
+}
